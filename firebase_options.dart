@@ -49,20 +49,4 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCJmwPBbjRjQ39sGOlqS3QTYR0B8Zp5BYc',
-    appId: '1:820103410831:android:d3c7c513fb7e3365526cfa',
-    messagingSenderId: '820103410831',
-    projectId: 'liberamentedonna-e2e35',
-    storageBucket: 'liberamentedonna-e2e35.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCJmwPBbjRjQ39sGOlqS3QTYR0B8Zp5BYc',
-    appId: '1:820103410831:ios:YOUR_IOS_APP_ID',
-    messagingSenderId: '820103410831',
-    projectId: 'liberamentedonna-e2e35',
-    storageBucket: 'liberamentedonna-e2e35.firebasestorage.app',
-    iosBundleId: 'com.liberamentedonna.app',
-  );
 }
